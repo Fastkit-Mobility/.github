@@ -24,7 +24,7 @@ The [documentation](https://fastkit-mobility.github.io/fastmob/learn/) has full 
 ## Performance
 
 <p align="center">
-  <img src="benchmark.png" alt="Fastkit-Mobility is 84 times faster than scikit-mobility, the geometric mean of 11 operations (31 to 186 times), with fastmob 0.3.4 and pandas on one thread, unsorted input, Intel Xeon Silver 4316" width="800">
+  <img src="benchmark.png" alt="Mean runtime of Fastkit-Mobility and seven other mobility libraries on 40 operations, log scale, presorted input, fastmob 0.3.4 with pandas on one thread, Intel Xeon Silver 4316. Fastkit-Mobility is the fastest in every comparison shown." width="800">
 </p>
 
 These are our own measurements of our own library. The
