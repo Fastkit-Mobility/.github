@@ -15,24 +15,20 @@ pip install fastmob pandas
 import pandas as pd
 from fastmob import radius_of_gyration
 
-df = pd.DataFrame({
-    "uid": ["alice"] * 3 + ["bob"] * 3,
-    "datetime": pd.to_datetime(["2020-01-01 08:00", "2020-01-01 09:00", "2020-01-01 10:00"] * 2),
-    "lat": [41.9, 42.0, 42.1, 40.7, 40.8, 41.0],
-    "lng": [12.5, 12.5, 12.6, -74.0, -74.0, -73.9],
-})
-
-print(radius_of_gyration(df))  # kilometres, one row per person
+df = pd.read_csv("checkins.csv")  # columns: uid, datetime, lat, lng
+radius_of_gyration(df)            # one row per person, in km
 ```
 
 The [documentation](https://fastkit-mobility.github.io/fastmob/learn/) has full examples.
 
 ## Performance
 
-Across 11 operations, fastmob was **84× faster than scikit-mobility** (geometric mean, range 31× to 186×): fastmob
-0.3.4 with pandas, one thread, unsorted input, on an Intel Xeon Silver 4316. These are our own measurements of our
-own library; the [protocol, code and results](https://github.com/Fastkit-Mobility/fastmob_benchmarks) are public so
-you can check them.
+<p align="center">
+  <img src="benchmark.png" alt="Fastkit-Mobility is 84 times faster than scikit-mobility, the geometric mean of 11 operations (31 to 186 times), with fastmob 0.3.4 and pandas on one thread, unsorted input, Intel Xeon Silver 4316" width="800">
+</p>
+
+These are our own measurements of our own library. The
+[protocol, code and results](https://github.com/Fastkit-Mobility/fastmob_benchmarks) are public so you can check them.
 
 ## Repositories
 
