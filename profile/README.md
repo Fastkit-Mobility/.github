@@ -34,7 +34,7 @@ These are our own measurements of our own library. The
 
 | Repository | What it is |
 |---|---|
-| [fastmob](https://github.com/Fastkit-Mobility/fastmob) | The Python library. Start here. |
+| [fastmob](https://github.com/Fastkit-Mobility/fastmob) | The Python library, and the place to start. |
 | [fastmob-vis](https://github.com/Fastkit-Mobility/fastmob-vis) | Interactive ECharts plots and maps for fastmob results |
 | [fastmob-core](https://github.com/Fastkit-Mobility/fastmob-core) | Rust compute kernels behind fastmob |
 | [fastmob-rs](https://github.com/Fastkit-Mobility/fastmob-rs) | Rust API for Polars DataFrames |

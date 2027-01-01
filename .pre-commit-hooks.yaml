@@ -1,0 +1,6 @@
+- id: vale-ai-tells
+  name: vale (ai-tells)
+  description: Flag AI-sounding prose in Markdown with the Fastkit-Mobility rules
+  entry: vale/check.py
+  language: script
+  types: [markdown]
