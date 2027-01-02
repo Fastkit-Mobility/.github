@@ -1,0 +1,28 @@
+name: Vale
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_call:
+    inputs:
+      ref:
+        description: Fastkit-Mobility/.github ref that holds the rules
+        type: string
+        default: main
+
+permissions:
+  contents: read
+
+jobs:
+  vale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/checkout@v6
+        with:
+          repository: Fastkit-Mobility/.github
+          ref: ${{ inputs.ref || github.sha }}
+          path: .fastkit-github
+      # Every tracked Markdown file, not only the ones this change touches.
+      - run: python3 .fastkit-github/vale/check.py
